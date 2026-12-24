@@ -17,7 +17,7 @@ function Main() {
             <a href="https://www.linkedin.com/in/self-mustafa/" target="_blank" rel="noreferrer"><LinkedInIcon /></a>
           </div>
           <h1>Mustafa</h1>
-          <p>Founder, Mustafa Code Sol Ltd — Python/FastAPI Backend &amp; Automation Engineer</p>
+          <p>Ghulam Mustafa, Python/FastAPI Backend &amp; Automation Engineer</p>
           <p className="tagline-sub">5+ years freelance &middot; 200+ projects delivered &middot; Fiverr 4.9★ &middot; Upwork Top Rated</p>
 
           <div className="hero-cta">

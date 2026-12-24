@@ -21,7 +21,7 @@ function Timeline() {
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
             <h3 className="vertical-timeline-element-title">Founder & Lead Engineer</h3>
-            <h4 className="vertical-timeline-element-subtitle">Mustafa Code Sol Ltd — Remote (Registered London, UK)</h4>
+            <h4 className="vertical-timeline-element-subtitle">Ghulam Mustafa (independent), Remote</h4>
             <p>
               Founded and lead a UK-registered software company delivering Python/FastAPI backends, browser-automation integrations, and self-hosted infrastructure to commercial clients, generating $70K-$100K+ in combined engagement revenue.
             </p>
